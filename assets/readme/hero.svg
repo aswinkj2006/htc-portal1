@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" fill="none">
+  <title>HTC Portal (v1) — Hunt the Code Briefing Prototype</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F17" />
+      <stop offset="100%" stop-color="#141B29" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="420" rx="24" fill="url(#bg)" />
+  <rect x="1" y="1" width="1198" height="418" rx="23" stroke="#253147" stroke-width="2" />
+  <g transform="translate(64, 72)">
+    <rect x="0" y="0" width="276" height="36" rx="18" fill="#172033" stroke="#00D2FF" stroke-width="1.5" />
+    <text x="138" y="24" text-anchor="middle" fill="#67E8F9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700">HTC PORTAL PROTOTYPE</text>
+    <text x="0" y="118" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="56" font-weight="800" letter-spacing="-1">HTC Portal v1</text>
+    <text x="0" y="168" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22">Early React + Vite prototype of the Hunt the Code</text>
+    <text x="0" y="198" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22">briefing site (superseded by htc-portal).</text>
+  </g>
+</svg>
